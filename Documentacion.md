@@ -64,6 +64,8 @@ Tanto en peticiones POST como PUT se debe respetar este objeto, caso contrario d
 ![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/2a9c06a3-e6b2-4bd3-8cf2-7a58d00ba9d6)
 ![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/ead1400b-86a2-4f4b-8960-afe1894def08)
 ![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/13603a87-9386-4d8f-93e3-bb3e4cdb3426)
+![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/df045585-6176-4bbc-b2f3-c702fb777300)
+
 
 ### DELETE
 ![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/1c334810-107e-489a-a207-681c43aca564)
