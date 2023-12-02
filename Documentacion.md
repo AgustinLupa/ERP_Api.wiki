@@ -22,17 +22,17 @@ En el caso de que existan errores de validación, por ejemplo no respetar campos
 ### DELETE
 ![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/81232d80-7a05-4673-9895-8a8259c73538)
 
-### Guardar / modificar usuario
-Tanto en peticiones POST como PUT se debe respetar este objeto, caso contrario devuelve un 400 bad request.<br>
-![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/fd503292-c8ee-4de2-b243-c38a5ca78a7c)
-
-### POST
+### Login
 _Nota: por el momento devuelve 500 tanto para el caso de error de servidor como el de login fallido._
 ![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/8eac7c3c-08cb-47ca-b46f-70233ea84a3d)<br>
 Cumple con las condiciones de este objeto, caso contrario devuelve un 400 bad request.<br>
 ![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/d8a19c67-faff-496e-b8cc-fd9186c0b381)
 
-***
+### Guardar / modificar usuario
+Tanto en peticiones POST como PUT se debe respetar este objeto, caso contrario devuelve un 400 bad request.<br>
+![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/fd503292-c8ee-4de2-b243-c38a5ca78a7c)
+
+### POST
 ![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/c43bc29b-e741-4d17-ad87-73cb0663a1be)
 
 ### PUT
