@@ -9,7 +9,7 @@ La mayoría de los endpoints devuelven en el body el siguiente objeto:<br>
 
 ***
 
-En el caso de que existan errores de validación, por ejemplo no respetar campos requeridos, el sistema retorna el siguiente objeto:
+En el caso de que existan errores de validación, por ejemplo no respetar campos requeridos, el sistema retorna el siguiente objeto:<br>
 ![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/377dc14f-2229-4ce8-9487-51c6ecfd3b85) <br>
 <br>Los endpoint con icono de candado requieren autenticación para ser accedidos.
 
