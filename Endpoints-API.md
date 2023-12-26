@@ -1,4 +1,3 @@
-# Aca estan todos los endpoints de la API ERP
 ### Objetos de respuesta
 La mayoría de los endpoints devuelven en el body el siguiente objeto:<br>
 ![image](https://github.com/AgustinLupa/ERP_Api/assets/64920999/0a802960-bcd3-4945-931f-95bfdc1d880e)<br>
